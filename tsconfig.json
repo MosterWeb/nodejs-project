@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {   
+    "outDir": "./dist", // Carpeta donde se guardará el JavaScript compilado (opcional)
+    "rootDir": "./src", // Carpeta raíz de los archivos TypeScript
+    "lib": ["esnext"],
+    "strict": false, // Habilita todas las revisiones estrictas de tipo
+    "sourceMap": true, // Genera archivos .map para facilitar la depuración
+    "esModuleInterop": true, // Permite compatibilidad entre CommonJS y ES Modules
+    "declaration": true, // Genera archivos .d.ts para definiciones de tipos
+  },
+  "include": ["src/**/*.ts"] // Archivos o carpetas a incluir en la compilación
+}
